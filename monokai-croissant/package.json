@@ -2,10 +2,13 @@
   "name": "monokai-croissant",
   "displayName": "Monokai Croissant",
   "description": "A beautiful dark theme based on Monokai Extended with custom tweaks",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "yn1323",
   "engines": {
     "vscode": "^1.80.0"
+  },
+  "scripts": {
+    "package": "npx vsce package"
   },
   "categories": [
     "Themes"
