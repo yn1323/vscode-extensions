@@ -1,0 +1,33 @@
+{
+  "name": "monokai-croissant",
+  "displayName": "Monokai Croissant",
+  "description": "A beautiful dark theme based on Monokai Extended with custom tweaks",
+  "version": "0.0.1",
+  "publisher": "yn1323",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "monokai",
+    "dark theme",
+    "color theme",
+    "croissant"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Monokai Croissant",
+        "uiTheme": "vs-dark",
+        "path": "./themes/monokai-croissant-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yn1323/monokai-croissant"
+  },
+  "license": "MIT"
+}
